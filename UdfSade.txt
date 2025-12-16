@@ -1,0 +1,314 @@
+Declare External Function IntToStr
+integer
+Returns
+CString(10)
+Entry_point 'fIntToStr' Module_name 'UdfSade.dll';
+
+Declare External Function GerSeqHis
+Cstring(21)
+Returns
+CString(17)
+Entry_point 'GerSeqHis' Module_name 'UdfSade.dll';
+
+Declare External Function DayYear
+Cstring(12)
+Returns
+Integer By Value
+Entry_point 'fDayYear' Module_name 'UdfSade.dll';
+
+Declare External Function SeqRandom
+cstring(22),
+integer
+returns
+cstring(22)
+Entry_point 'fSeqRandom' Module_name 'UdfSade.dll';
+
+Declare External Function Endereco
+cstring(10),
+cstring(70),
+cstring(10),
+cstring(40),
+cstring(20),
+cstring(20),
+cstring(02)
+returns
+cstring(172)
+Entry_point 'fEndereco' Module_name 'UdfSade.dll';
+
+Declare External Function TextOcorL
+cstring(100),
+cstring(100),
+cstring(100),
+cstring(100),
+cstring(100),
+cstring(100),
+cstring(100),
+cstring(100),
+cstring(100),
+cstring(100)
+returns
+cstring(100)
+Entry_point 'fTextOcorL' Module_name 'UdfSade.dll';
+
+declare external function DateToStr
+cstring(12)
+returns
+cstring(10)
+entry_point 'fDateToStr' module_name 'UdfSade.dll';
+
+declare external function ExtrDay
+date
+returns
+integer by value
+entry_point 'fExtrDay' module_name 'UdfSade.dll';
+
+declare external function CalcInterDiv
+  integer, integer, integer
+  returns
+  integer by value
+  entry_point 'CalcInterDiv' module_name 'UdfSade.dll';
+
+declare external function FDataMes
+  cstring(01),
+  cstring(09),
+  integer
+  returns
+  Date
+  entry_point 'fDataMes' module_name 'UdfSade.dll';
+
+declare external function FObsFatura
+  cstring(20),
+  cstring(160),
+  cstring(160),
+  integer
+  returns
+  cstring(240)
+  entry_point 'fObsFatura' module_name 'UdfSade.dll';
+
+declare external function FCheckFiles
+  cstring(10),
+  cstring(08),
+  cstring(100),
+  cstring(020)
+  returns
+  cstring(03)
+  entry_point 'fCheckFiles' module_name 'UdfSade.dll';
+
+declare external function FormatCgcCpf
+  cstring(18)
+  returns
+  cstring(18)
+  entry_point 'fFormatCgcCpf' module_name 'UdfSade.dll';
+
+declare external function LeftChar
+  cstring(70)
+  returns
+  cstring(40)
+  entry_point 'fLeftChar' module_name 'UdfSade.dll';
+
+declare external function IntCalc
+  double precision
+  returns
+  double precision by Value
+  entry_point 'fIntCalc' module_name 'UdfSade.dll';
+
+declare external function TransDocl
+  cstring(03),
+  integer,
+  integer
+  returns
+  cstring(10)
+  entry_point 'fTransDocl' module_name 'UdfSade.dll';
+
+declare external function TransDocr
+  cstring(03),
+  integer
+  returns
+  cstring(10)
+  entry_point 'fTransDocr' module_name 'UdfSade.dll';
+
+declare external function LengthStr
+  cstring(254)
+  returns
+  integer by value
+  entry_point 'fLengthStr' module_name 'UdfSade.dll';
+
+declare external function TextoOcor
+  cstring(100),
+  cstring(100),
+  cstring(100),
+  cstring(100),
+  cstring(100),
+  cstring(100),
+  cstring(100)
+  returns
+  cstring(100)
+  entry_point 'fTextoOcor' module_name 'UdfSade.dll';
+
+declare external function FloatToStr
+  double precision,
+  integer
+  returns
+  cstring(15)
+  entry_point 'fFloatToStr' module_name 'UdfSade.dll';
+
+declare external function IntStrZeros
+  integer,
+  integer
+  returns
+  cstring(15)
+  entry_point 'fIntStrZeros' module_name 'UdfSade.dll';
+
+declare external function FloatStrZeros
+  double precision
+  returns
+  cstring(10)
+  entry_point 'fFloatStrZeros' module_name 'UdfSade.dll';
+
+declare external function HorasValor
+  cstring(4)
+  returns
+  double precision by value
+  entry_point 'fHorasValor' module_name 'UdfSade.dll';
+
+declare external function DiferHoras
+  cstring(4),
+  cstring(4)
+  returns
+  cstring(4)
+  entry_point 'fDiferHoras' module_name 'UdfSade.dll';
+
+declare external function SomaHoras
+  cstring(4),
+  cstring(4)
+  returns
+  cstring(4)
+  entry_point 'fSomaHoras' module_name 'UdfSade.dll';
+
+declare external function fCopyFiles
+  cstring(100),
+  cstring(100),
+  cstring(100),
+  cstring(100)
+  returns cstring(03)
+  entry_point 'fBackup' module_name 'UdfSade.dll';
+
+declare external function fRestoreFiles
+  cstring(100),
+  cstring(100),
+  cstring(100),
+  cstring(100)
+  returns cstring(03)
+  entry_point 'fRestore' module_name 'UdfSade.dll';
+
+declare external function PasswReg
+  cstring(60)
+  returns cstring(60)
+  entry_point 'fPasswReg' module_name 'UdfSade.dll';
+
+declare external function CheckReg
+  cstring(30),
+  cstring(60)
+  returns cstring(03)
+  entry_point 'fCheckReg' module_name 'UdfSade.dll';
+
+declare external function CreateReg
+  cstring(06),
+  cstring(06),
+  cstring(06),
+  cstring(06),
+  cstring(06),
+  cstring(30),
+  cstring(05)
+  returns cstring(60)
+  entry_point 'fCreateReg' module_name 'UdfSade.dll';
+
+declare external function EncDirectory
+  cstring(100)
+  returns cstring(03)
+  entry_point 'fEncDirectory' module_name 'UdfSade.dll';
+
+declare external function FindFiles
+  cstring(60)
+  returns cstring(03)
+  entry_point 'fEncArquivo' module_name 'UdfSade.dll';
+
+declare external function DiferTime
+  integer,
+  integer,
+  integer,
+  integer,
+  integer
+  returns cstring(04)
+  entry_point 'fDiferTime' module_name 'UdfSade.dll';
+
+declare external function ConverTime
+  cstring(254)
+  returns
+  double precision by value
+  entry_point 'fConverTime' module_name 'UdfSade.dll';
+
+declare external function ConverHora
+  cstring(254)
+  returns
+  integer by value
+  entry_point 'fConverHora' module_name 'UdfSade.dll';
+
+declare external function ConverMinutos
+  cstring(254)
+  returns
+  integer by value
+  entry_point 'fConverMinutos' module_name 'UdfSade.dll';
+
+declare external function MonthOfYear
+  cstring(254)
+  returns cstring(03)
+  entry_point 'MonthOfYear' module_name 'UdfSade.dll';
+
+declare external function YearOfDate
+  cstring(254)
+  returns 
+  integer by value
+  entry_point 'YearOfDate' module_name 'UdfSade.dll';
+
+declare external function Round
+  double precision,
+  integer
+  returns
+  double precision by value
+  entry_point 'fRound' module_name 'UdfSade.dll';
+
+declare external function LTrim
+  cstring(254)
+  returns
+  cstring(254)
+  entry_point 'lTrim' module_name 'UdfSade.dll';
+
+declare external function RTrim
+  cstring(254)
+  returns
+  cstring(254)
+  entry_point 'rTrim' module_name 'UdfSade.dll';
+
+declare external function ExtrTime
+  cstring(255)
+  returns cstring(255)
+  entry_point 'ExtrTime' module_name 'UdfSade.dll';
+
+declare external function ExtrClock
+  cstring(254)
+  returns cstring(08)
+  entry_point 'ExtrTime' module_name 'UdfSade.dll';
+
+declare external function Retstring
+  cstring(254),
+  integer,
+  integer
+  returns cstring(254)
+  entry_point 'SubString' module_name 'UdfSade.dll';
+
+declare external function Mod
+  integer, integer
+  returns
+  integer by value
+  entry_point 'Modulo' module_name 'UdfSade.dll';
